@@ -1,3 +1,7 @@
+# admiraldiscovery 0.7.0
+
+* Added variables from the new {admiralophtha} ADGA template and the {admiralneuro} and {admiralmetabolic} ADLB templates to the variable listing. (#91)
+
 # admiraldiscovery 0.6.0
 
 * Added latest presentations in 2026 (#86, @manciniedoardo)
