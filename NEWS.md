@@ -1,3 +1,7 @@
+# admiraldiscovery 0.7.0
+
+* Added latest presentations in 2026H2 to the {admiral} presentation listing. (#90, @manciniedoardo)
+
 # admiraldiscovery 0.6.0
 
 * Added latest presentations in 2026 (#86, @manciniedoardo)
